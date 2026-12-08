@@ -1,0 +1,9 @@
+# Phase Handoff Instructions: Phase 05 -> Phase 06
+
+## Pre-Handoff Checklist
+1. Confirm **Phase 05** Exit Gate (`GATE-P5-01`) is **Signed/Approved** in `docs/00-core/P7-DECISION-LOG.md`.
+2. Confirm all 5 Quality Control prompts in `prompts/quality-control/PHASE-05-*.md` passed with zero open critical blockers.
+3. Confirm `docs/00-core/P12-PROJECT-STATE.md` and `planning/04-UNRESOLVED-DECISION-REGISTER.md` are updated.
+
+## Next Step
+Load `prompts/phases/PHASE-06-PROMPT.md` in Google AI Studio and begin `MS-06-01`.
